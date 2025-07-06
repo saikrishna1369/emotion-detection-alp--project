@@ -119,3 +119,7 @@ for epoch in range(1, epochs + 1):
 
     print(f"✅ Epoch {epoch}: Accuracy = {100. * correct / total:.2f}%")
     torch.save(model.state_dict(), "face_transformer_model.pt")
+
+
+
+

@@ -37,6 +37,7 @@ const EmotionWebcam = ({ onEmotionChange }) => {
           landmarks = landmarks.slice(0, 468);
         }
         if (landmarks.length === 468) {
+          window.lastLandmarks = landmarks;
           console.log('Sending landmarks:', landmarks.length, landmarks[0]);
           try {
             const response = await fetch('http://localhost:5000/api/emotion', {
