@@ -198,7 +198,7 @@ const TherapistDashboard = () => {
               <Users className="therapist-dashboard-logo-icon" />
             </div>
             <div>
-              <h1 className="therapist-dashboard-title">ALP Therapist Portal</h1>
+              <h1 className="therapist-dashboard-title">ALP Instructor Portal</h1>
               <p className="therapist-dashboard-welcome">Welcome back, {user?.name}</p>
             </div>
           </div>

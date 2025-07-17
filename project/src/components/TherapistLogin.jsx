@@ -44,7 +44,7 @@ const TherapistLogin = () => {
           <div className="therapist-login-icon">
             <Users className="w-8 h-8 text-white" />
           </div>
-          <h1 className="therapist-login-title">Therapist Login</h1>
+          <h1 className="therapist-login-title">Instructor Login</h1>
         </div>
         <form onSubmit={handleSubmit} className="therapist-login-form">
           <div className="therapist-login-input-wrap">
@@ -99,7 +99,7 @@ const TherapistLogin = () => {
             type="button"
           >
             <UserPlus className="w-4 h-4" />
-            Sign Up as Therapist
+            Sign Up as Instructor
           </button>
         </div>
       </div>

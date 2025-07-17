@@ -359,7 +359,7 @@ app.get('/api/assignments/:studentId', async (req, res) => {
   }
 });
 
-// (Optional) GET all assignments for therapist dashboard
+
 app.get('/api/assignments', async (req, res) => {
   try {
     const assignments = await Assignment.find();
